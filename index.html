@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Document Portal</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <div class="brand-mark">SD</div>
+    <div>
+      <h1>Student Document Portal</h1>
+      <p>Document Search &amp; Display System</p>
+    </div>
+  </div>
+  <span class="demo-badge">DEMO / UNOFFICIAL</span>
+</header>
+
+<main class="container">
+  <section class="hero">
+    <div>
+      <span class="eyebrow">ROLL NUMBER SEARCH</span>
+      <h2>Find Student Document</h2>
+      <p>Enter a roll number to display the document available in this demo database.</p>
+    </div>
+    <div class="search-box">
+      <input id="rollInput" type="text" inputmode="numeric" placeholder="Enter Roll No." autocomplete="off">
+      <button id="searchBtn">Search</button>
+    </div>
+    <div id="message" class="message"></div>
+  </section>
+
+  <section id="result" class="result hidden">
+    <div class="result-head">
+      <div>
+        <span class="eyebrow">SEARCH RESULT</span>
+        <h3>Student Document</h3>
+      </div>
+      <button class="print-btn" onclick="window.print()">Print</button>
+    </div>
+
+    <div class="student-card">
+      <div class="field"><span>Roll No.</span><strong id="roll"></strong></div>
+      <div class="field"><span>Student Name</span><strong id="name"></strong></div>
+      <div class="field"><span>Father's Name</span><strong id="father"></strong></div>
+      <div class="field"><span>Course</span><strong id="course"></strong></div>
+      <div class="field"><span>Examination</span><strong id="exam"></strong></div>
+      <div class="field"><span>Division</span><strong id="division"></strong></div>
+    </div>
+
+    <div class="document-wrap">
+      <div class="document-title">
+        <h4>Certificate / Document</h4>
+        <span>Demo record</span>
+      </div>
+      <img src="assets/certificate_shivam.jpg" alt="Student certificate document">
+    </div>
+  </section>
+
+  <section id="empty" class="empty">
+    <div class="empty-icon">⌕</div>
+    <h3>Search by Roll Number</h3>
+    <p>Try the demo roll number: <b>201010114165</b></p>
+  </section>
+</main>
+
+<footer>
+  <p><b>Important:</b> This is an independent demo portal and is not an official university verification service.</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
